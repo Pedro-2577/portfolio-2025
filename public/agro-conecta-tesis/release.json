@@ -1,8 +1,8 @@
 {
   "project": "AgroConecta",
   "version": "0.3.0",
-  "sourceCommit": "affb2ab812018a58e3b2a7b396f4abcf7cd2ab23",
+  "sourceCommit": "13ab123b673b0170fc4e0334940a044f75b5379d",
   "dirty": false,
-  "builtAt": "2026-11-26T18:57:25.026Z",
+  "builtAt": "2026-12-07T23:31:39.082Z",
   "mode": "catálogo ficticio y simulación en navegador; sin backend productivo"
 }
