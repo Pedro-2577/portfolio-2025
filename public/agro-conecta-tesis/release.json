@@ -1,8 +1,8 @@
 {
   "project": "AgroConecta",
   "version": "0.3.0",
-  "sourceCommit": "8c13def28cbdb6eae8d4f77aaf2fdb63d6b0c7ab",
+  "sourceCommit": "91835077c4788a4037f82d26200d6fdc645eca1a",
   "dirty": false,
-  "builtAt": "2026-12-09T21:03:22.336Z",
+  "builtAt": "2026-12-09T21:04:11.902Z",
   "mode": "catálogo de WeCanAgro y simulación en navegador"
 }
