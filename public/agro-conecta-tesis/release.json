@@ -1,8 +1,8 @@
 {
   "project": "AgroConecta",
   "version": "0.3.0",
-  "sourceCommit": "adcaae79ac977f5c98d56ed39c9812d6efffcb39",
+  "sourceCommit": "fd899e9e1a64f173712170fd1386de43834507e4",
   "dirty": true,
-  "builtAt": "2026-12-10T14:37:45.037Z",
+  "builtAt": "2026-12-10T14:42:28.586Z",
   "mode": "catálogo de insumos y simulación en navegador"
 }

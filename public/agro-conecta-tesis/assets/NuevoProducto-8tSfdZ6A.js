@@ -1,1 +1,0 @@
-import{t as e}from"./ProductForm-DfSdg_MY.js";import{R as t,X as n,q as r,r as i}from"./index-Cz9O8EZm.js";var a={components:{ProductForm:e}};function o(e,i,a,o,s,c){let l=n(`ProductForm`);return r(),t(l)}var s=i(a,[[`render`,o]]);export{s as default};
