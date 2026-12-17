@@ -81,7 +81,7 @@
   .app-content .admin-products-table tbody td:last-child { padding-top: 10px; border-top: 1px solid var(--line); }
 }
 
-.workspace-content:has(> .workspace-heading) > table:not(.admin-products-table) {
+.workspace-content > table:not(.admin-products-table) {
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
@@ -89,6 +89,13 @@
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
+}
+
+@media (width > 600px) {
+  .workspace-content > table:not(.admin-products-table) {
+    display: table;
+    table-layout: fixed;
+  }
 }
 
 .workspace-content > table:not(.admin-products-table) th {
