@@ -80,3 +80,57 @@
   .app-content .admin-products-table tbody td { padding: 0; border: 0; }
   .app-content .admin-products-table tbody td:last-child { padding-top: 10px; border-top: 1px solid var(--line); }
 }
+
+.workspace-content:has(> .workspace-heading) > table:not(.admin-products-table) {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.workspace-content > table:not(.admin-products-table) th {
+  padding: 16px 24px;
+  text-align: left;
+  color: var(--forest);
+  background: var(--paper);
+}
+
+.workspace-content > table:not(.admin-products-table) th:last-child,
+.workspace-content > table:not(.admin-products-table) td:last-child {
+  width: 180px;
+  text-align: right;
+}
+
+.workspace-content > table:not(.admin-products-table) td {
+  padding: 16px 24px;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.workspace-content > table:not(.admin-products-table) td a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--forest);
+  border-radius: 8px;
+  color: var(--forest);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.workspace-content > table:not(.admin-products-table) td a:hover { background: var(--paper); }
+.workspace-content > table:not(.admin-products-table) td a:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+
+@media (max-width: 600px) {
+  .workspace-content > table:not(.admin-products-table) { display: block; border: 0; background: transparent; }
+  .workspace-content > table:not(.admin-products-table) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .workspace-content > table:not(.admin-products-table) tbody { display: grid; gap: 12px; }
+  .workspace-content > table:not(.admin-products-table) tr { display: grid; gap: 12px; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  .workspace-content > table:not(.admin-products-table) td,
+  .workspace-content > table:not(.admin-products-table) td:last-child { width: auto; padding: 0; border: 0; text-align: left; }
+}
