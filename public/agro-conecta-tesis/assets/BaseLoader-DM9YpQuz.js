@@ -1,0 +1,1 @@
+import{H as e,Y as t,r as n,z as r}from"./index-DILSPkR9.js";var i={name:`BaseLoader`},a={class:`loader`};function o(n,i,o,s,c,l){return t(),e(`div`,a,[...i[0]||=[r(`div`,{class:`sr-only`},`Cargando...`,-1)]])}var s=n(i,[[`render`,o]]);export{s as t};
