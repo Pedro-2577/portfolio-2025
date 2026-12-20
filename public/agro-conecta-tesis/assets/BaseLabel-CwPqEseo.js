@@ -1,0 +1,1 @@
+import{H as e,Y as t,Z as n,r}from"./index-CA24g61b.js";var i={name:`BaseLabel`},a={class:`block mb-1`};function o(r,i,o,s,c,l){return t(),e(`label`,a,[n(r.$slots,`default`)])}var s=r(i,[[`render`,o]]);export{s as t};
