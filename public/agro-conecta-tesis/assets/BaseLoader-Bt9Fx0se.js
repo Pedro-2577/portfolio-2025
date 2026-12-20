@@ -1,0 +1,1 @@
+import{B as e,U as t,X as n,r}from"./index-BFmYA7mH.js";var i={name:`BaseLoader`},a={class:`loader`};function o(r,i,o,s,c,l){return n(),t(`div`,a,[...i[0]||=[e(`div`,{class:`sr-only`},`Cargando...`,-1)]])}var s=r(i,[[`render`,o]]);export{s as t};
