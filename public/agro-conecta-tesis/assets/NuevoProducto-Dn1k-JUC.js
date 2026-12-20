@@ -1,0 +1,1 @@
+import{t as e}from"./ProductForm-7O5gUhQ1.js";import{$ as t,V as n,X as r,r as i}from"./index-DLWgqBou.js";var a={components:{ProductForm:e}};function o(e,i,a,o,s,c){let l=t(`ProductForm`);return r(),n(l)}var s=i(a,[[`render`,o]]);export{s as default};
