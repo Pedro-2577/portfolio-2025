@@ -1,0 +1,1 @@
+import{t as e}from"./ProductForm-CNYPtyKS.js";import{$ as t,V as n,X as r,r as i}from"./index-DdeRYeav.js";var a={components:{ProductForm:e}};function o(e,i,a,o,s,c){let l=t(`ProductForm`);return r(),n(l,{editing:``})}var s=i(a,[[`render`,o]]);export{s as default};
