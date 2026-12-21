@@ -1,0 +1,1 @@
+import{$ as e,W as t,Z as n,i as r}from"./index-BvbhGepx.js";var i={name:`BaseLabel`},a={class:`block mb-1`};function o(r,i,o,s,c,l){return n(),t(`label`,a,[e(r.$slots,`default`)])}var s=r(i,[[`render`,o]]);export{s as t};
