@@ -1,0 +1,1 @@
+import{t as e}from"./ProductForm-CF638VRM.js";import{H as t,Z as n,et as r,i}from"./index-sEc8arLS.js";var a={components:{ProductForm:e}};function o(e,i,a,o,s,c){let l=r(`ProductForm`);return n(),t(l)}var s=i(a,[[`render`,o]]);export{s as default};
