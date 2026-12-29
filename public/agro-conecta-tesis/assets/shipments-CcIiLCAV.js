@@ -1,0 +1,1 @@
+var e={pending:`Pendiente`,scheduled:`Programado`,transit:`En camino`,incident:`Con incidencia`,delivered:`Entregado`,cancelled:`Cancelado`};export{e as t};

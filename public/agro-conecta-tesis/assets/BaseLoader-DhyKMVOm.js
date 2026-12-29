@@ -1,0 +1,1 @@
+import{Q as e,V as t,W as n,i as r}from"./index-Bbx3dLhE.js";var i={name:`BaseLoader`},a={class:`loader`};function o(r,i,o,s,c,l){return e(),n(`div`,a,[...i[0]||=[t(`div`,{class:`sr-only`},`Cargando...`,-1)]])}var s=r(i,[[`render`,o]]);export{s as t};

@@ -1,0 +1,1 @@
+import{Q as e,W as t,et as n,i as r}from"./index-Bbx3dLhE.js";var i={name:`BaseLabel`},a={class:`block mb-1`};function o(r,i,o,s,c,l){return e(),t(`label`,a,[n(r.$slots,`default`)])}var s=r(i,[[`render`,o]]);export{s as t};
