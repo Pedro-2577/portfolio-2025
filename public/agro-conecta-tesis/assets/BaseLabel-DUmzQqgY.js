@@ -1,0 +1,1 @@
+import{K as e,i as t,rt as n,tt as r}from"./index-PnMpgn50.js";var i={name:`BaseLabel`},a={class:`block mb-1`};function o(t,i,o,s,c,l){return r(),e(`label`,a,[n(t.$slots,`default`)])}var s=t(i,[[`render`,o]]);export{s as t};
