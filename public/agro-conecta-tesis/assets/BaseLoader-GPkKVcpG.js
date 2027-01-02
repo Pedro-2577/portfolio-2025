@@ -1,0 +1,1 @@
+import{K as e,U as t,i as n,tt as r}from"./index-CFG70nI4.js";var i={name:`BaseLoader`},a={class:`loader`};function o(n,i,o,s,c,l){return r(),e(`div`,a,[...i[0]||=[t(`div`,{class:`sr-only`},`Cargando...`,-1)]])}var s=n(i,[[`render`,o]]);export{s as t};
