@@ -1,0 +1,1 @@
+import{t as e}from"./ProductForm-B7Wxlw_V.js";import{W as t,i as n,it as r,tt as i}from"./index-GspF8seM.js";var a={components:{ProductForm:e}};function o(e,n,a,o,s,c){let l=r(`ProductForm`);return i(),t(l)}var s=n(a,[[`render`,o]]);export{s as default};
