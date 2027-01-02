@@ -1,0 +1,1 @@
+import{G as e,H as t,et as n,i as r}from"./index-BtDFW0pC.js";var i={name:`BaseLoader`},a={class:`loader`};function o(r,i,o,s,c,l){return n(),e(`div`,a,[...i[0]||=[t(`div`,{class:`sr-only`},`Cargando...`,-1)]])}var s=r(i,[[`render`,o]]);export{s as t};

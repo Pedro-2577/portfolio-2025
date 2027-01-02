@@ -1,0 +1,1 @@
+import{G as e,et as t,i as n,nt as r}from"./index-BtDFW0pC.js";var i={name:`BaseLabel`},a={class:`block mb-1`};function o(n,i,o,s,c,l){return t(),e(`label`,a,[r(n.$slots,`default`)])}var s=n(i,[[`render`,o]]);export{s as t};

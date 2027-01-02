@@ -1,8 +1,8 @@
 {
   "project": "AgroConecta",
   "version": "0.3.0",
-  "sourceCommit": "a2bd79ae1193ede2582d4bcda04e5752f5e3e981",
+  "sourceCommit": "c784e5316c457aa18a4bf1a71ad5d02a26831476",
   "dirty": false,
-  "builtAt": "2027-01-02T04:45:33.897Z",
+  "builtAt": "2027-01-02T04:56:02.873Z",
   "mode": "catálogo, cuentas y negociaciones con Firebase"
 }
